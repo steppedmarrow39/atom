@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171715">
+  <title>Атом — формула в частицах</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Атом — на главную"><span class="brand-mark"><i></i><i></i><i></i></span><span>атом<span class="brand-dot">.</span></span></a>
+    <span class="top-note"><span class="live-dot"></span> Простая химия в картинках</span>
+  </header>
+
+  <main>
+    <section class="intro">
+      <div class="eyebrow"><span>01</span> ФОРМУЛА → ЧАСТИЦЫ</div>
+      <h1>Увидь, из чего<br>состоит <em>вещество.</em></h1>
+      <p class="lead">Введи химическую формулу — и мы покажем её состав наглядно и без сложных слов.</p>
+      <form class="search" id="formula-form">
+        <label class="sr-only" for="formula-input">Химическая формула</label>
+        <span class="search-icon" aria-hidden="true">⌕</span>
+        <input id="formula-input" value="H₂O" placeholder="Например, H₂O" autocomplete="off" spellcheck="false">
+        <button type="submit">Показать <span aria-hidden="true">→</span></button>
+      </form>
+      <button class="random-button" id="random-formula" type="button" aria-label="Сгенерировать случайную формулу" title="Случайная формула"><span aria-hidden="true">⚄</span><span class="random-label">Случайная формула</span></button>
+      <div class="examples"><span>Попробуй:</span><button data-formula="H2O">H₂O</button><button data-formula="CO2">CO₂</button><button data-formula="NaCl">NaCl</button><button data-formula="Ca(OH)2">Ca(OH)₂</button></div>
+      <p class="error" id="error" aria-live="polite"></p>
+    </section>
+
+    <section class="result" aria-label="Визуализация вещества">
+      <div class="result-head">
+        <div><div class="result-label"><span class="live-dot"></span> МОДЕЛЬ ЧАСТИЦ</div><h2 id="substance-name">Вода</h2></div>
+        <div class="formula-badge" id="formula-display">H₂O</div>
+      </div>
+      <div class="visual" id="visual" aria-label="Модель молекулы воды"></div>
+      <div class="legend" id="legend"></div>
+      <details class="composition">
+        <summary>Разобрать состав подробнее <span>+</span></summary>
+        <div class="composition-content">
+          <div class="stats" id="stats"></div>
+          <div class="table-wrap"><table><thead><tr><th>Элемент</th><th>Атомов</th><th>Доля в формуле</th></tr></thead><tbody id="composition-rows"></tbody></table></div>
+        </div>
+      </details>
+      <div class="summary"><span class="summary-icon">✳</span><p id="summary-text">Одна молекула воды состоит из двух атомов водорода и одного атома кислорода.</p></div>
+      <div class="result-foot"><span>Упрощённая модель</span><span>● Размеры и расстояния не в масштабе</span></div>
+    </section>
+
+    <section class="how">
+      <div class="how-title"><span class="eyebrow"><span>02</span> КАК ЧИТАТЬ</span><h2>Формула — это<br>короткий рецепт.</h2></div>
+      <div class="how-cards">
+        <article class="how-card"><span class="step">А</span><div class="mini-formula">H<sub>2</sub>O</div><h3>Буквы — элементы</h3><p>Каждая заглавная буква начинает название элемента. Например, H — водород, O — кислород.</p></article>
+        <article class="how-card"><span class="step">Б</span><div class="mini-formula">H<sub class="tiny-sub">2</sub>O</div><h3>Маленькая цифра — количество</h3><p>Индекс после буквы показывает, сколько таких атомов. Если цифры нет — атом один.</p></article>
+        <article class="how-card"><span class="step">В</span><div class="mini-formula">Ca(OH)<sub>2</sub></div><h3>Скобки умножаются</h3><p>Индекс после скобок относится ко всему, что внутри. Здесь две группы OH.</p></article>
+      </div>
+    </section>
+    <footer><span class="brand small"><span class="brand-mark"><i></i><i></i><i></i></span><span>атом<span class="brand-dot">.</span></span></span><span class="author">Захаров Богдан · ПО-1-26 · 2026 год</span></footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
